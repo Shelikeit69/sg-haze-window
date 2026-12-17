@@ -1,8 +1,8 @@
 # Shadow model status (shadow-v1)
 
-Scored at 2026-12-17T01:56:45+00:00 UTC. Criteria: docs/promotion_criteria.md
+Scored at 2026-12-17T18:59:11+00:00 UTC. Criteria: docs/promotion_criteria.md
 
-- Logged predictions with a known outcome: 14830
+- Logged predictions with a known outcome: 15065
 - Distinct haze days scored (12-24 h): 8 / 30 needed
 
 | Criterion | Met |
